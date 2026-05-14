@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+data/audit.db
+data/backups/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.streamlit/
